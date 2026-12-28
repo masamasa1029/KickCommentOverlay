@@ -3,7 +3,9 @@
 // @namespace    masamasa1029.kick-comment-overlay
 // @description  Kick のコメントを、動画の左端または右端に縦リストで重ねて表示します（コメントは Pusher から取得、アーカイブ対応）。
 // @match        https://kick.com/*
-// @version      0.1.0
+// @version      0.1.1
+// @updateURL    https://raw.githubusercontent.com/masamasa1029/KickCommentOverlay/main/KickCommentOverlay.user.js
+// @downloadURL  https://raw.githubusercontent.com/masamasa1029/KickCommentOverlay/main/KickCommentOverlay.user.js
 // @author       masamasa1029
 // @license      MIT
 // @grant        GM_registerMenuCommand

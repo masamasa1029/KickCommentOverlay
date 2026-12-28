@@ -16,8 +16,9 @@ Twitch 版は [TwitchCommentOverlay](https://github.com/masamasa1029/TwitchComme
 
 ## インストール
 
-Tampermonkey を入れたブラウザで `KickCommentOverlay.user.js` を開いて
-インストールしてください。
+Tampermonkey を入れたブラウザで、以下のリンクを開いてください。
+
+https://raw.githubusercontent.com/masamasa1029/KickCommentOverlay/main/KickCommentOverlay.user.js
 
 ## 使い方
 
