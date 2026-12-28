@@ -3,7 +3,7 @@
 // @namespace    masamasa1029.kick-comment-overlay
 // @description  Kick のコメントを、動画の左端または右端に縦リストで重ねて表示します（コメントは Pusher から取得、アーカイブ対応）。
 // @match        https://kick.com/*
-// @version      0.1.3
+// @version      0.1.4
 // @updateURL    https://raw.githubusercontent.com/masamasa1029/KickCommentOverlay/main/KickCommentOverlay.user.js
 // @downloadURL  https://raw.githubusercontent.com/masamasa1029/KickCommentOverlay/main/KickCommentOverlay.user.js
 // @author       masamasa1029
@@ -1579,6 +1579,10 @@
         word-break: break-all;
       }
       #${SCRIPT_NAME} img.${SCRIPT_NAME}-emote {
+        /* サイト側の全体CSSで img が block になっている場合の打ち消し。
+           block のままだとスタンプ1個ごとに改行されてしまう。 */
+        display: inline-block;
+        width: auto;
         height: 1.35em;
         vertical-align: -0.3em;
         margin: 0 1px;
