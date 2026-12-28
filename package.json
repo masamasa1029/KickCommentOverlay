@@ -1,0 +1,12 @@
+{
+  "description": "Kickコメントオーバーレイ（Tampermonkeyスクリプト）の開発用設定",
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "name": "kick-comment-overlay",
+  "private": true,
+  "scripts": {
+    "check": "node --check KickCommentOverlay.user.js && eslint KickCommentOverlay.user.js"
+  },
+  "type": "module"
+}
